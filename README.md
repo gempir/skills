@@ -9,10 +9,10 @@ My agent skills.
 ## Install
 
 ```sh
-npx skills add gempir/skills -g
+bunx skills add gempir/skills -g
 ```
 
-Pull later changes with `npx skills update -g`.
+Pull later changes with `bunx skills update -g`.
 
 ## Add a skill
 
